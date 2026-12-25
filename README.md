@@ -24,20 +24,44 @@
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 💻 Programming Languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,html,css,js,react,nextjs,ts,tailwind,php,mysql,sqlite,git,github,vscode&perline=5" />
+  <img src="https://skillicons.dev/icons?i=python,php,js,ts,html,css" />
 </p>
 
-## 🤖 AI & Machine Learning
+## 🌐 Web Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,opencv,tensorflow,pytorch&perline=5" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,django,bootstrap,tailwind,threejs,vite" />
+</p>
+
+## 🗄️ Database & Package Management
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,npm" />
+</p>
+
+## 🤖 AI, Machine Learning & Data Science
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn" />
 </p>
 
 <p align="center">
-  Machine Learning · Data Analysis · NLP · Scikit-learn · AI Applications
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
+</p>
+
+## 🧰 Tools & Platforms
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,canva" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cisco-049FD9?style=for-the-badge&logo=cisco&logoColor=white" />
 </p>
 
 ---
