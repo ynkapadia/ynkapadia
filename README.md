@@ -100,3 +100,10 @@ A Django-based academic task management application with assignment tracking, re
 <p align="center">
   ✨ "Building, learning, and improving — one project at a time."
 </p>
+
+
+<h2 align="center">🐍 My Contribution Graph</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ynkapadia/ynkapadia/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</p>
