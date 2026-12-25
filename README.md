@@ -1,5 +1,4 @@
-<!-- Animated Header -->
-<p align="center">
+ <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Computer+Science+Student;Web+Developer;AI+%26+Machine+Learning+Enthusiast;Python+Developer;Building+Ideas+Into+Reality" alt="Typing SVG" />
 </p>
 
@@ -38,52 +37,42 @@
 </p>
 
 <p align="center">
-  <b>Currently exploring:</b> Machine Learning · Data Analysis · NLP · Scikit-learn · AI Applications
+  Machine Learning · Data Analysis · NLP · Scikit-learn · AI Applications
 </p>
 
 ---
 
-## 💻 Featured Projects
+## 💻 Featured Project
 
 ### 📚 Academic Task Manager
-A Django-based academic task management application with assignment tracking, reminders, desktop notifications, and user authentication.
 
-🔗 [Live Project](https://kapadiayatri.pythonanywhere.com/)
+A Django-based academic task management application with assignment tracking, reminders, desktop notifications, user authentication, and a responsive interface.
 
-### 🏡 House Price Prediction
-A Machine Learning project that predicts house prices using Python and data analysis techniques.
-
-🔗 [GitHub Repository](https://github.com/ynkapadia/House-Price-Prediction)
-
-### 💬 Amazon Review Sentiment Analysis
-A Machine Learning project that classifies Amazon product reviews as positive or negative using TF-IDF and Logistic Regression.
-
-🔗 [GitHub Repository](https://github.com/ynkapadia/Week3-Amazon-Review-Sentiment-Analysis)
-
-### 📊 Sales Data Analysis
-Analyzed sales data using Python to identify revenue trends, top-selling products, and business insights.
-
-🔗 [GitHub Repository](https://github.com/ynkapadia/Week2-Sales-Data-Analysis)
+<p>
+  <a href="https://kapadiayatri.pythonanywhere.com/">
+    <img src="https://img.shields.io/badge/Live_Demo-Visit_Project-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ynkapadia&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ynkapadia&layout=compact&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=ynkapadia&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ynkapadia&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ynkapadia&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=ynkapadia&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ynkapadia&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <img src="https://github-profile-trophy.screw-hand.vercel.app/?username=ynkapadia&theme=onedark&no-frame=true&column=6" />
 </p>
 
 ---
@@ -92,22 +81,22 @@ Analyzed sales data using Python to identify revenue trends, top-selling product
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yatri-kapadia-92013037b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://yatrikapadia.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=googlechrome" />
+    <img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="mailto:yatrikapadia@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+    <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+</p>
+
+<p align="center">
+  <i>Always open to learning, collaborating, and building something amazing!</i>
 </p>
 
 ---
 
 <p align="center">
-  <i>"Building, learning, and improving — one project at a time."</i> ✨
-</p>
-
-<p align="center">
-  ⭐ If you like my work, consider exploring my repositories!
+  ✨ "Building, learning, and improving — one project at a time."
 </p>
